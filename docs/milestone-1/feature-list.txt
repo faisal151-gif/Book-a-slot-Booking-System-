@@ -1,0 +1,11 @@
+Slot-Appointment Booking System & Reminders:
+
+1) User registration and login; 
+2) View available time slots and book with instant confirmation; 
+3) Cancel or reschedule bookings; 
+4) Booking history for each user; 
+5) Automated email reminders (24h and 1h before, timing customizable); 
+6) Admin dashboard to add, edit and cancel time slots; 
+7) Calendar view of all bookings; 
+8) CSV export of upcoming bookings; 
+9) Responsive interface for customers and admins."
